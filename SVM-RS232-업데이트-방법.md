@@ -2,16 +2,22 @@ Revision History
 23.1.16 : June.Shin - init version   
 
 ***
-기존에는 펌웨어 파일인 .out파일을 TI UNIFLASH SW와 JTAG를 이용하여 업데이트 함.
-유지 보수가 많아짐에 따라 업데이트의 편의를 위해 RS232업데이트 기능을 추가하였음.
+기존에는 펌웨어 파일인 .out파일을 UNIFLASH 프로그램과 JTAG를 이용하여 업데이트 하였음.
+유지 보수가 많아짐에 따라 업데이트의 편의를 위해 RS232업데이트 기능을 추가함.
+
+MCU의 FLASH중 A영역에는 RS232 업데이터를 FLASH B영역은 펌웨어 영역으로 사용한다.
+FLASH A에 RS232 업데이터는 Jtag으로 업데이트 해줘야 하며, 그 후에는 RS232업데이터가 동작하게 되면서 
+RS232로 펌웨어 업데이트가 가능하다. 
+
    
-# 1. 최초 1회 JTAG으로 RS232 업데이터 설치
+# 1. [최초 1회] JTAG으로 RS232 업데이터 설치
 생산된 보드에 최초 1회는 RS232업데이트를 지원해주는 펌웨어를 설치해야 한다.
 펌웨어 이름은 "flash_rom.out"파일이며 UNIFLASH로 Jtag을 연결하여 펌웨어를 설치한다.
 설치 후 Jtag을 빼면 LED25번이 1초 간격으로 빠르게 5회 깜박이면 이 때 부터 RS232로 업데이트가 가능하다.
 ![image](https://user-images.githubusercontent.com/81146457/212626908-15afb769-e51b-45ad-a77a-3a0a4eb1c748.png)
    
-# 2. RS232로 업데이트
+# 2. PC RS232컨버터로 MCU 펌웨어 업데이트
+RS232로 펌웨어를 업데이트 하기 위해서는 기존 .out파일이 아닌 .hex파일이 있어야 한다. SVM은 V1.00.07부터 .hex로 배포된다.   
 첨부된 DP_SW_SVM_CPU1_UPDATER.exe 파일을 실행하여 아래와 같은 순서로 진행한다.
 1. "COM PORT"에 PC RS232컨버터 COM번호를 입력    
 2. "open"을 눌러 SVM의 펌웨어 파일(hex)를 선택   
@@ -19,3 +25,16 @@ Revision History
    
 업데이트가 성공적으로 진행되면 "업데이트 완료." 가 출력되고, 업데이트된 버전이 출력된다.
 
+
+***
+## 다운로드
+### "flash_rom.out" : Jtag 업데이트 펌웨어   
+http://gofile.me/4fNp4/eIQlTdhT4
+
+### "DP_SW_SVM_CPU1_UPDATER.exe" : PC용 .Hex 업데이트 SW   
+http://gofile.me/4fNp4/v8kk2LFRI
+
+### MCU펌웨어
+![image](https://user-images.githubusercontent.com/81146457/212640463-8021e213-ec60-491d-8113-4dc70be0aed8.png)
+    
+NAS에서 Internal/Portable에 따른 최신 버전을 받도록 한다.
