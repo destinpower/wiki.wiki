@@ -17,5 +17,5 @@ Revision History
 2. "open"을 눌러 SVM의 펌웨어 파일(hex)를 선택   
 ![image](https://user-images.githubusercontent.com/81146457/212637810-d8275aa1-6485-4885-b912-cc9f0eb2cd46.png)
    
-업데이트가 성공적으로 진행되면 "업데이트 완료." 가 출력되고, 업데이트된 버전이 출려고딘다.
+업데이트가 성공적으로 진행되면 "업데이트 완료." 가 출력되고, 업데이트된 버전이 출력된다.
 
