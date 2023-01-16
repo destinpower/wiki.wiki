@@ -12,5 +12,10 @@ Revision History
 ![image](https://user-images.githubusercontent.com/81146457/212626908-15afb769-e51b-45ad-a77a-3a0a4eb1c748.png)
    
 # 2. RS232로 업데이트
-첨부된 DP_SW_SVM_CPU1_UPDATER.exe 파일을 실행하여 SVM의 펌웨어 파일(hex)를 선택하면 업데이트가 완료된다.
---> 업데이터로 재부팅안되서 mcu수정중..
+첨부된 DP_SW_SVM_CPU1_UPDATER.exe 파일을 실행하여 아래와 같은 순서로 진행한다.
+1. "COM PORT"에 PC RS232컨버터 COM번호를 입력    
+2. "open"을 눌러 SVM의 펌웨어 파일(hex)를 선택   
+![image](https://user-images.githubusercontent.com/81146457/212637810-d8275aa1-6485-4885-b912-cc9f0eb2cd46.png)
+   
+업데이트가 성공적으로 진행되면 "업데이트 완료." 가 출력되고, 업데이트된 버전이 출려고딘다.
+
