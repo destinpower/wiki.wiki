@@ -1,6 +1,6 @@
 Revision History
 23.1.18 : June.Shin - init version   
-
+23.2.14 : June.Shin - RS232 PC Updater 파일 다운로드 링크 업데이트(Console log 활성화-업데이트 실패 줄어 듬)
 ***
 기존에는 펌웨어 파일인 .out파일을 UNIFLASH 프로그램과 JTAG를 이용하여 업데이트 하였음.
 유지 보수가 많아짐에 따라 업데이트의 편의를 위해 RS232업데이트 기능을 추가함.
@@ -37,7 +37,7 @@ PC용 업데이트 기능을 SVM 모니터링 페이지 추가하면 더 편리�
 http://gofile.me/4fNp4/eIQlTdhT4
 
 ### "DP_SW_SVM_CPU1_UPDATER.exe" : PC용 .Hex 업데이트 SW   
-http://gofile.me/4fNp4/v8kk2LFRI
+http://gofile.me/4fNp4/0GyasQrJz
 
 ### MCU펌웨어
 ![image](https://user-images.githubusercontent.com/81146457/212640463-8021e213-ec60-491d-8113-4dc70be0aed8.png)
