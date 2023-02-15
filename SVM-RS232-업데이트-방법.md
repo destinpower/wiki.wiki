@@ -42,4 +42,6 @@ http://gofile.me/4fNp4/0GyasQrJz
 ### MCU펌웨어
 ![image](https://user-images.githubusercontent.com/81146457/212640463-8021e213-ec60-491d-8113-4dc70be0aed8.png)
     
-NAS에서 Internal/Portable에 따른 최신 버전을 받도록 한다.
+NAS에서 Internal/Portable에 따른 최신 버전을 받으시기 바랍니다.
+Portable은 보드 개정 버전에 따라 Rev.o과 Rev.1 로 나뉘어 있습니다.
+Portable장비 업데이트 시에는 이경춘 선임 또는 상현씨에게 문의바랍니다.
